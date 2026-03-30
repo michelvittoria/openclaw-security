@@ -329,11 +329,6 @@ Este projeto segue o [Código de Conduta Contributor Covenant](https://www.contr
 
 Este projeto está licenciado sob a licença MIT - veja o arquivo [LICENSE](LICENSE) para detalhes.
 
-## 🙏 Agradecimentos
-
-- Equipe de segurança da informação
-- Comunidade open source
-- Contribuidores e testadores
 
 ---
 
