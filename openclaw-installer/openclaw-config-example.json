@@ -1,0 +1,61 @@
+{
+  "agent": {
+    "name": "Analista de Segurança da Informação",
+    "version": "1.0.0",
+    "description": "Agente especializado em análise de ameaças de segurança da informação",
+    "language": "pt-BR",
+    "timezone": "America/Sao_Paulo"
+  },
+  "security": {
+    "sandbox_enabled": true,
+    "max_analysis_time_seconds": 30,
+    "rate_limit_per_user_per_minute": 10,
+    "max_concurrent_analyses": 3,
+    "allowed_file_types": [".jpg", ".jpeg", ".png", ".gif", ".bmp", ".txt", ".pdf"],
+    "max_file_size_mb": 5,
+    "blocked_domains": [],
+    "trusted_domains": []
+  },
+  "analysis": {
+    "enable_url_analysis": true,
+    "enable_domain_analysis": true,
+    "enable_link_analysis": true,
+    "enable_screenshot_analysis": true,
+    "enable_phone_analysis": true,
+    "enable_metadata_extraction": true,
+    "enable_ocr": true,
+    "cache_results": true,
+    "cache_ttl_seconds": 3600
+  },
+  "reporting": {
+    "language": "pt-BR",
+    "include_timestamp": true,
+    "include_evidence": true,
+    "include_recommendations": true,
+    "risk_levels": ["low", "medium", "high", "critical"],
+    "max_report_length": 2000
+  },
+  "telegram": {
+    "bot_token": "",
+    "allowed_users": [],
+    "command_prefix": "/",
+    "rate_limit_messages_per_minute": 5,
+    "welcome_message": "Olá! Eu sou o Analista de Segurança da Informação do OpenClaw. Envie um link, domínio, URL, screenshot ou número de telefone para análise.",
+    "help_message": "Comandos disponíveis:\n/start - Iniciar interação\n/help - Mostrar esta ajuda\n/status - Ver status do agente\n/test - Executar teste de conexão",
+    "error_message": "Desculpe, ocorreu um erro ao processar sua solicitação. Tente novamente ou contate o administrador.",
+    "unauthorized_message": "Você não está autorizado a usar este bot. Contate o administrador para ser adicionado à allowlist."
+  },
+  "logging": {
+    "level": "info",
+    "retention_days": 30,
+    "rotation_size_mb": 10,
+    "format": "json",
+    "include_stacktrace": false
+  },
+  "notifications": {
+    "enable_alerts": true,
+    "alert_threshold": "high",
+    "notify_on_startup": true,
+    "notify_on_shutdown": true
+  }
+}
