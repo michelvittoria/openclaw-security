@@ -325,11 +325,6 @@ Configure webhooks para notificações em:
 ### Código de Conduta
 Este projeto segue o [Código de Conduta Contributor Covenant](https://www.contributor-covenant.org/).
 
-## 📄 Licença
-
-Este projeto está licenciado sob a licença MIT - veja o arquivo [LICENSE](LICENSE) para detalhes.
-
-
 ---
 
 **⚠️ Aviso de Segurança**: Este é um projeto de segurança. Use com responsabilidade e apenas em sistemas que você tem permissão para testar. O desenvolvedor não se responsabiliza por uso indevido.
